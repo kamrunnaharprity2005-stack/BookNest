@@ -80,6 +80,10 @@ The app does not use Firebase Storage. Cloudinary returns an image link and a pu
 |:---:|:---:|:---:|
 | <img width="216" height="361" alt="feed" src="https://github.com/user-attachments/assets/2971dc10-7aee-4115-bfbb-eaaa2b043c84" /> | <img width="202" height="317" alt="drawer" src="https://github.com/user-attachments/assets/13161454-f821-4e38-9e9d-3fddaa0422ea" /> | <img width="209" height="313" alt="reset password" src="https://github.com/user-attachments/assets/9e571a29-fcea-4af5-991e-5356f03a6800" /> |
 
+| Change Profile | Reset new profile | Remove profile photo |
+|:---:|:---:|:---:|
+| <img width="145" height="238" alt="profile" src="https://github.com/user-attachments/assets/53fde2a4-a27e-4415-bb3e-bf3fbf5e5ca3" /> | <img width="194" height="226" alt="change profile" src="https://github.com/user-attachments/assets/548ec6e6-ed3f-4eac-bcf8-de21160f760a" /> | <img width="194" height="235" alt="Remove profile" src="https://github.com/user-attachments/assets/9d031c68-f538-4bba-8bf4-2e58119c10ff" /> |
+
 | Create Post | Your Posts | |
 |:---:|:---:|:---:|
 | <img width="138" height="290" alt="create post" src="https://github.com/user-attachments/assets/58949888-53d3-4c0a-9fc0-ccdf262ea416" /> | <img width="149" height="255" alt="your post" src="https://github.com/user-attachments/assets/2290e3ec-f51d-4592-a6a8-5f72d6c8d49b" /> | |
