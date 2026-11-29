@@ -48,7 +48,8 @@ The app is built with **Kotlin** in **Android Studio**. It uses **Firebase Authe
 4. Open **Your Posts** to change the image, edit the caption or delete a post.
 5. Use **Reset Password** to change the password, or **Logout** to sign out.
 
-<img width="329" height="313" alt="workflow" src="https://github.com/user-attachments/assets/389ad811-3515-4962-a19c-1c33cd2a588d" />
+<img width="402" height="328" alt="workflow 3" src="https://github.com/user-attachments/assets/42b9a8a9-03b0-4cf4-abbb-c9172ab8d6ef" />
+
 
    
 
